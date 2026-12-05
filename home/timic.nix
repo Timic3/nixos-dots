@@ -178,6 +178,9 @@ in
     '';
   };
 
+  # `z foo` jumps to the most-used directory matching "foo"; `zi` picks from a list (bash and zsh)
+  programs.zoxide.enable = true;
+
   # Prompt, styled after Starship's defaults: timic@nixos in ~/dir on  master [!?] took 3s
   # Tooltips (segments shown only while typing a command) are added by the modules that need them.
   programs.oh-my-posh = {
